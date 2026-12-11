@@ -84,20 +84,8 @@
           <article>
             <p class="section-label">Kind words</p>
           </article>
-          <div class="reviews-grid">
-            <article class="review-card">
-              <p>The cake looked incredible and tasted even better. Everyone at the party asked where it came from.</p>
-              <strong>Danielle R.</strong>
-            </article>
-            <article class="review-card">
-              <p>Our cupcakes were polished, adorable, and perfectly on theme. Ordering was easy from start to finish.</p>
-              <strong>Melissa T.</strong>
-            </article>
-            <article class="review-card">
-              <p>Good Batter nailed the design and the butter pecan flavor was a huge hit.</p>
-              <strong>Jordan K.</strong>
-            </article>
-            <article class="feature-item">
+          <div class="reviews-grid" data-reviews-grid data-reviews-mode="featured" data-reviews-limit="3" aria-live="polite">
+            <article class="feature-item" data-reviews-more>
               <p>Want to see more feedback? Visit our <a href="about.html#reviews">full reviews section</a>.</p>
               <p class="next-page"><a href="about.html#reviews"><i class="fa-solid fa-arrow-circle-right"></i></a> </p>
             </article>
@@ -174,5 +162,6 @@
   </div>
 
   <script src="assets/js/site.js" defer></script>
+  <script src="assets/js/reviews.js" defer></script>
 </body>
 </html>
